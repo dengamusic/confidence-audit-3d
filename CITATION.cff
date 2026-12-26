@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper.
+title: Is the Confidence of Feed-Forward 3D Reconstruction Models an Error Estimate?
+authors:
+  - family-names: Deng
+    given-names: Nanxing Nick
+  - family-names: Cheng
+    given-names: Qing
+  - family-names: Zeller
+    given-names: Niclas
+  - family-names: Cremers
+    given-names: Daniel
+repository-code: https://github.com/dengamusic/confidence-audit-3d
+license:
+  - MIT
+  - CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-26

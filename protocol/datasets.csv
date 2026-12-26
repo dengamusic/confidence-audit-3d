@@ -1,0 +1,14 @@
+dataset,name,url,max_depth,reference_depth,clip_spacing,note
+scannet,"ScanNet, validation",http://www.scan-net.org,10,sensor,64,30 scenes drawn at random. The first 30 frames of a scene are skipped
+scannet_train,"ScanNet, training",http://www.scan-net.org,10,sensor,64,30 scenes drawn at random. The first 30 frames of a scene are skipped
+tum,"TUM RGB-D, static",https://cvg.cit.tum.de/data/datasets/rgbd-dataset,10,sensor,64,
+tum_dynamic,"TUM RGB-D, dynamic",https://cvg.cit.tum.de/data/datasets/rgbd-dataset,10,sensor,64,
+7scenes,7-Scenes,https://www.microsoft.com/en-us/research/project/rgb-d-dataset-7-scenes/,10,sensor,64,"the depth is moved from the depth camera to the colour camera, see README.md"
+bonn,Bonn RGB-D Dynamic,https://www.ipb.uni-bonn.de/data/rgbd-dynamic-dataset/,10,sensor,64,"the recorded poses belong to the motion-capture marker and are converted to the camera with the two matrices of the dataset page. The depth is multiplied by 1.0593, see README.md"
+kitti,KITTI,https://www.cvlibs.net/datasets/kitti/,80,annotated LiDAR,64,poses from the GPS/IMU record. Clips with an unreliable record have no pose
+blendedmvs,BlendedMVS,https://github.com/YoYo000/BlendedMVS,10,rendered from a mesh,8,images of 746 x 560 pixels from the copy infinity1096/blendedmvs_processed on Hugging Face. Scenes with a median depth below 10
+co3dv2,CO3Dv2,https://github.com/facebookresearch/co3d,50,multi-view stereo,64,pixels inside the reliability mask of the dataset
+dl3dv,DL3DV benchmark,https://github.com/DL3DV-10K/Dataset,50,COLMAP points,64,"depth at the keypoints of the released reconstruction, images of the folder images_4"
+sintel,"MPI Sintel, training, final pass",http://sintel.is.tue.mpg.de,80,synthetic,8,
+vkitti2,"Virtual KITTI 2, clone",https://europe.naverlabs.com/proxy-virtual-worlds-vkitti-2/,80,synthetic,64,
+dynamic_replica,"Dynamic Replica, validation, left camera",https://dynamic-stereo.github.io/,10,synthetic,64,
